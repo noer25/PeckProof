@@ -1,0 +1,157 @@
+[
+  {
+    "error": "的",
+    "correct": "地",
+    "context": "动词前"
+  },
+  {
+    "error": "地",
+    "correct": "的",
+    "context": "名词前"
+  },
+  {
+    "error": "得",
+    "correct": "的",
+    "context": "名词前"
+  },
+  {
+    "error": "做",
+    "correct": "作",
+    "context": "抽象动作"
+  },
+  {
+    "error": "作",
+    "correct": "做",
+    "context": "具体动作"
+  },
+  {
+    "error": "在",
+    "correct": "再",
+    "context": "表示重复"
+  },
+  {
+    "error": "再",
+    "correct": "在",
+    "context": "表示位置"
+  },
+  {
+    "error": "像",
+    "correct": "象",
+    "context": "表示形状"
+  },
+  {
+    "error": "象",
+    "correct": "像",
+    "context": "表示相似"
+  },
+  {
+    "error": "带",
+    "correct": "戴",
+    "context": "佩戴饰品"
+  },
+  {
+    "error": "戴",
+    "correct": "带",
+    "context": "携带物品"
+  },
+  {
+    "error": "以",
+    "correct": "已",
+    "context": "表示完成"
+  },
+  {
+    "error": "已",
+    "correct": "以",
+    "context": "表示目的"
+  },
+  {
+    "error": "及",
+    "correct": "即",
+    "context": "表示就是"
+  },
+  {
+    "error": "即",
+    "correct": "及",
+    "context": "表示和"
+  },
+  {
+    "error": "决",
+    "correct": "绝",
+    "context": "表示绝对"
+  },
+  {
+    "error": "绝",
+    "correct": "决",
+    "context": "表示决定"
+  },
+  {
+    "error": "需",
+    "correct": "须",
+    "context": "表示必须"
+  },
+  {
+    "error": "须",
+    "correct": "需",
+    "context": "表示需要"
+  },
+  {
+    "error": "反映",
+    "correct": "反应",
+    "context": "化学反应"
+  },
+  {
+    "error": "反应",
+    "correct": "反映",
+    "context": "反映情况"
+  },
+  {
+    "error": "权利",
+    "correct": "权力",
+    "context": "国家权力"
+  },
+  {
+    "error": "权力",
+    "correct": "权利",
+    "context": "公民权利"
+  },
+  {
+    "error": "义气",
+    "correct": "意气",
+    "context": "意气风发"
+  },
+  {
+    "error": "意气",
+    "correct": "义气",
+    "context": "讲义气"
+  },
+  {
+    "error": "盈利",
+    "correct": "营利",
+    "context": "以营利为目的"
+  },
+  {
+    "error": "营利",
+    "correct": "盈利",
+    "context": "盈利多少"
+  },
+  {
+    "error": "启用",
+    "correct": "起用",
+    "context": "起用人才"
+  },
+  {
+    "error": "起用",
+    "correct": "启用",
+    "context": "启用新方案"
+  },
+  {
+    "error": "学历",
+    "correct": "学力",
+    "context": "同等学力"
+  },
+  {
+    "error": "学力",
+    "correct": "学历",
+    "context": "学历证书"
+  }
+]

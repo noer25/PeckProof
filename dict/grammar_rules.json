@@ -1,0 +1,50 @@
+[
+  {
+    "pattern": "SPECIAL_DEDUPE_CHECK",
+    "description": "连续重复词"
+  },
+  {
+    "pattern": "通过.{2,}使",
+    "description": "滥用介词导致主语残缺"
+  },
+  {
+    "pattern": "对于.{2,}来说",
+    "description": "句式杂糅"
+  },
+  {
+    "pattern": "大约.{2,}左右",
+    "description": "成分赘余"
+  },
+  {
+    "pattern": "约.{2,}左右",
+    "description": "成分赘余"
+  },
+  {
+    "pattern": "近.{2,}左右",
+    "description": "成分赘余"
+  },
+  {
+    "pattern": "超过.{2,}以上",
+    "description": "成分赘余"
+  },
+  {
+    "pattern": "不足.{2,}以下",
+    "description": "成分赘余"
+  },
+  {
+    "pattern": "防止.{2,}不再",
+    "description": "否定不当"
+  },
+  {
+    "pattern": "避免.{2,}不再",
+    "description": "否定不当"
+  },
+  {
+    "pattern": "难道.{2,}否认",
+    "description": "否定不当"
+  },
+  {
+    "pattern": "难道.{2,}不是",
+    "description": "否定不当"
+  }
+]
